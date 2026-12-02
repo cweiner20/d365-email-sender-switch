@@ -1,0 +1,13 @@
+<environmentvariabledefinition schemaname="cw_EmailSenderSwitch_DefaultQueue">
+  <description default="Fallback shared mailbox queue used when the Case is not in a queue that has an email address. Enter the queue's email address (recommended) or its exact name.">
+    <label description="Fallback shared mailbox queue used when the Case is not in a queue that has an email address. Enter the queue's email address (recommended) or its exact name." languagecode="1033" />
+  </description>
+  <displayname default="Email Sender Switch - Default queue">
+    <label description="Email Sender Switch - Default queue" languagecode="1033" />
+  </displayname>
+  <introducedversion>1.0.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>

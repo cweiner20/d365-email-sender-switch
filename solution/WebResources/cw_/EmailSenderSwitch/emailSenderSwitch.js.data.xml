@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{ea64d352-76ee-f111-84e9-70a8a5af1073}</WebResourceId>
+  <Name>cw_/EmailSenderSwitch/emailSenderSwitch.js</Name>
+  <DisplayName>Email Sender Switch</DisplayName>
+  <Description>Switches the email From field between the user and a shared queue mailbox. https://github.com/cweiner20/d365-email-sender-switch</Description>
+  <WebResourceType>3</WebResourceType>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>0</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <IsHidden>0</IsHidden>
+  <FileName>/WebResources/cw_EmailSenderSwitchemailSenderSwitchjsEA64D352-76EE-F111-84E9-70A8A5AF1073</FileName>
+</WebResource>

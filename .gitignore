@@ -1,0 +1,5 @@
+# Built solution zips go to GitHub Releases, not the repo
+*.zip
+.env
+.DS_Store
+Thumbs.db
