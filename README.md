@@ -2,7 +2,7 @@
 
 A **Send from** toggle for the Email form in Dynamics 365 Customer Engagement. One click switches the **From** field between the agent's own mailbox and the shared support mailbox, and new emails on a case start out from the shared mailbox.
 
-![New email on a case, sent from the Help Desk shared mailbox](docs/images/01-shared-mailbox-default.png)
+![Turning Send from off switches From to the agent; turning it on switches back to the Help Desk queue](docs/images/00-toggle-demo.gif)
 
 ## Why
 
